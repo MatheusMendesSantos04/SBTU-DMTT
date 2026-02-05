@@ -1,0 +1,12 @@
+aqui sera meio que um fluxograma do que iremeos fazer
+
+
+
+
+tirar as linhas ativas dos PDF's 
+
+saber os dias uteis dos 3 meses que seriam 09 | 10 | 11 dos anos 2019 e 2025
+
+separar as linhas por empresa e por mês
+
+fazer automação no report center, para pegar os dados de passageiros por sentido
