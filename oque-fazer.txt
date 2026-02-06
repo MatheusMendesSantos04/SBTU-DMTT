@@ -10,3 +10,44 @@ saber os dias uteis dos 3 meses que seriam 09 | 10 | 11 dos anos 2019 e 2025
 separar as linhas por empresa e por mês
 
 fazer automação no report center, para pegar os dados de passageiros por sentido
+
+
+
+login = http://mrc.maceio.prodatamobility.com.br/xDefault.aspx
+
+passageiro por sentido = http://mrc.maceio.prodatamobility.com.br/Aut/ManagerReports/rc_GenericReport.aspx?RptId=352
+
+
+data inicial campo = <input datatype="Date" required="1" autocomp="" style="width:70px" id="ctl00_ContentPlaceHolder1_ucGridFilter_pnlControls_Filter_DATA_INI" type="text" class="valDataDia valOb" value="">
+
+data final campo = <input datatype="Date" required="1" autocomp="" style="width:70px" id="ctl00_ContentPlaceHolder1_ucGridFilter_pnlControls_Filter_DATA_FIM" type="text" class="valDataDia valOb" value="">
+
+botao das empresa = <button id="btnAddAll_EMP" onclick="return AddAll('ctl00_ContentPlaceHolder1_ucGridFilter_pnlControls_Filter_EMP','ctl00_ContentPlaceHolder1_ucGridFilter_pnlControls_EmptyFilter_EMP');">&gt;&gt;</button>
+
+nome da linha = <input datatype="none" required="0" autocomp="" style="width:300px" id="ctl00_ContentPlaceHolder1_ucGridFilter_pnlControls_Filter_LINHA" type="text" class="valText" value="">
+
+botao do excel = <img src="../../Skin/Img/x_AdvanceOptions.png" title="Opções Avançadas" alt="" id="ImgOptions" style="cursor: pointer" onclick="return ShowOptions();">
+
+primeira parte  = <select name="ctl00$ContentPlaceHolder1$ddlExportType" id="ctl00_ContentPlaceHolder1_ddlExportType">
+	<option value="-1">--Selecione--</option>
+	<option value="1">PDF (.pdf)</option>
+	<option value="2">Microsoft Office Excel (.xls)</option>
+	<option value="3">Microsoft Office Word (.doc)</option>
+	<option value="4">CSV (.txt)</option>
+	<option value="5">CrystalReport (.rpt)</option>
+	<option value="6">HTML (.htm)</option>
+	<option value="7">XML (.xml)</option>
+	<option value="8">RTF (.rtf)</option>
+	<option value="9">Texto (.txt)</option>
+
+</select>
+
+pra selecionar o valor 2 <option value="2">Microsoft Office Excel (.xls)</option>
+
+
+apertar o botao de salvar = <button id="btnOptions" style="width:75px" onclick="return SaveOptions();">
+                    Salvar
+                </button>
+
+
+apertar botão de gerar relatorio = <input type="submit" name="ctl00$ContentPlaceHolder1$ucGridFilter$btnFilter" value="Gerar relatório" onclick="return ReportFilter(this);" id="ctl00_ContentPlaceHolder1_ucGridFilter_btnFilter" class="okbtn">
